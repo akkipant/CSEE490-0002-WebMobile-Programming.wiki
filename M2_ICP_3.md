@@ -1,5 +1,5 @@
 # Introduction
-In this ICP we learned do API calls and do URL intent.
+In this ICP we learned to do API calls and do URL intent.
 
 # Objective
 Here is the list of Questions:
@@ -60,5 +60,5 @@ Tapping on any one of them opens the website for that specific Earthquake.
 # Conclusion
 We learned how to make requests in android studio and parse JSON Data.
 
-## [Youtube Link](https://youtu.be/1d4-VHUN-tk)
+## [Youtube Link](https://youtu.be/7p91kJNCnVY)
 [Download App](https://github.com/akkipant/CSEE490-0002-WebMobile-Programming/raw/master/M2_ICP_3/EarthquakeApp/Documentation/E_Quake.apk)
